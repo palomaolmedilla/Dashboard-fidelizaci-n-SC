@@ -191,3 +191,7 @@ Apartado06#bajas se mueve físicamente y en menú inmediatamente después03#anti
 
 ## Sin tipo integrado · 30/11
 Petición expresa: Sin Tipo pasa a categoría Sin tipo en cada tabla, no bloque independiente. Bajas166+220=386; alta Cómo nos ha conocido133+699=832; Por qué se apunta114+699=813. Recalcular porcentajes sobre esos totales. Sin tipo de altas no especifica pregunta, se incorpora como información no especificada en ambas, aviso no sumar preguntas. Totales son asignaciones de categorías, no personas únicas; conservar dedupcódigo por respuesta y nota. Prevalece sobre presentación anterior.
+
+
+## Motivo unificado C4 · 30/11
+BAJA ANTERIOR equivale a BAJA HECHA POR C4 (SOCIO NO PAGA Y NO CONTESTA), confirmado Paloma. Unir códigos únicos de ambas categorías antes de contar. Actual12+44,intersección0=>56,14,5% de386. Mostrar solo etiqueta BAJA HECHA POR C4 (SOCIO NO PAGA Y NO CONTESTA); total386conservado. Aplicar cada actualización, no sumar si existen solapamientos futuros.
