@@ -195,3 +195,7 @@ Petición expresa: Sin Tipo pasa a categoría Sin tipo en cada tabla, no bloque 
 
 ## Motivo unificado C4 · 30/11
 BAJA ANTERIOR equivale a BAJA HECHA POR C4 (SOCIO NO PAGA Y NO CONTESTA), confirmado Paloma. Unir códigos únicos de ambas categorías antes de contar. Actual12+44,intersección0=>56,14,5% de386. Mostrar solo etiqueta BAJA HECHA POR C4 (SOCIO NO PAGA Y NO CONTESTA); total386conservado. Aplicar cada actualización, no sumar si existen solapamientos futuros.
+
+
+## Rutas comprobadas 30/11 por la noche
+Carpetas SC renombradas, IDs conservados: 1. Ingresos 2026; 2. AADD 2026; 3. Socios (catálogo ESADE y SC, sexo, nac, fecha alta, cuota, ini, fin x 3); 4. Accesos (catálogo SC, accesos entrada y salida); 5. Bajas (código, fecha alta, fecha baja); 6. Bajas y altas por motivos; 7. Orientaciones (catálogo específico, código y fecha alta). Buscar rutas actuales por list_folder, no congelar nombres anteriores. Historico y presupuesto sin cambio. No generar cortes por traslado. BAJASid...ABPqQ/client30nov08:38:32 y...ABOJQ/08:38:45 descargadosoriginales:1264episodios código+alta,0cambios fecha baja contra estado27nov; cambios binarios/metadatos no cambian datos publicados. Motivos ycuotashistóricas30nov ya incorporados; no restaurar versiones previas.
